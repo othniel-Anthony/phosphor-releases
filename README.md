@@ -20,14 +20,14 @@ You can add as many accounts as you like.
 
 ## Using it
 
-- **Events:** calendar invites in your inboxes, plus iCloud Calendar, for the next 14 days. 15 minutes before each one it beeps and the title bar flashes.
+- **Events:** calendar invites in your inboxes, plus iCloud Calendar, for the next 14 days. 15 minutes before each one it beeps and the title bar flashes. Under **⚙ > Reminders** you choose which email accounts do that; the others' events still show, quietly.
 - **Tasks:** your starred (flagged) emails and iCloud reminders. Click a task's `[ ]` box to check it off: the star comes off the email, or the reminder is marked completed.
 - **Move and resize:** drag the widget to move it; drag either bottom corner to resize. It remembers both.
-- **Right-click** for everything else: refresh, add or sign out of accounts, turn event reminders on or off for each account, themes (Retro green, Retro red, Windows 11, Material You), start with Windows, and the version you have.
+- **Settings:** the **⚙** button at the top right opens the menu: refresh, add or sign out of accounts, Reminders, themes (Retro green, Retro red, Windows 11, Material You), start with Windows, and the version you have.
 
 ## Install
 
-Right-click the widget and choose **Install on this PC...** It installs for your Windows user only (no admin rights needed), adds a Start menu shortcut, and can start whenever you sign in to Windows.
+Click **⚙** and choose **Install on this PC...** It installs for your Windows user only (no admin rights needed), adds a Start menu shortcut, and can start whenever you sign in to Windows.
 
 ## Updates
 
